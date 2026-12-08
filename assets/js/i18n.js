@@ -15,7 +15,6 @@
     "Téléphone": "Phone",
     "Localisation": "Location",
     "Rabat, Maroc": "Rabat, Morocco",
-    "Télécharger mon CV": "Download my CV",
 
     // nav + titles
     "À propos": "About",
@@ -38,8 +37,6 @@
     "plateformes SaaS en production": "SaaS platforms in production",
     "de temps de traitement des réservations (Rakib)": "booking processing time (Rakib)",
     "d'une équipe de 3 personnes": "of a team of 3",
-    "CV Front-End React": "Front-End React CV",
-    "CV Mobile React Native": "React Native Mobile CV",
     "M'écrire": "Email me",
     "Ce que je fais": "What I do",
     "Interfaces modernes, responsive et performantes : TypeScript, Redux Toolkit, Tailwind CSS, intégration de maquettes Figma, consommation d'API REST.":
