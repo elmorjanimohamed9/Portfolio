@@ -26,8 +26,8 @@
       'Hi, I\'m <strong>Mohamed El Morjani</strong>, a Full-Stack Web &amp; Mobile developer specialised in <strong>React, Next.js, TypeScript, React Native and NestJS</strong>.',
     "Développeur Full-Stack chez Jump iT, avec près de 2 ans d'expérience, j'ai conçu et livré des plateformes SaaS B2B de bout en bout : interfaces web (Next.js, Redux Toolkit, Tailwind CSS), applications mobiles (React Native / Expo) et APIs (NestJS, Laravel).":
       "As a Full-Stack Developer at Jump iT with almost 2 years of experience, I have designed and delivered B2B SaaS platforms end to end: web interfaces (Next.js, Redux Toolkit, Tailwind CSS), mobile apps (React Native / Expo) and APIs (NestJS, Laravel).",
-    "Mon projet actuel est Stayzi, un SaaS de gestion de locations courte durée pour les conciergeries au Maroc. En tant que Tech Lead, j'ai défini l'architecture, instauré les standards de code (TypeScript strict, ESLint, tests Jest, revues de code) et conduit la revue de sécurité du client mobile.":
-      "My current project is Stayzi, a short-term rental management SaaS for concierge companies in Morocco. As Tech Lead, I defined the architecture, set the code standards (strict TypeScript, ESLint, Jest tests, code reviews) and led the security review of the mobile client.",
+    "Mon projet actuel est Stayzi, un SaaS de gestion de locations courte durée pour les conciergeries au Maroc. Au sein d'une équipe de 3 développeurs, je travaille sur l'architecture, les standards de code (TypeScript strict, ESLint, tests Jest, revues de code) et la sécurité du client mobile.":
+      "My current project is Stayzi, a short-term rental management SaaS for concierge companies in Morocco. As part of a team of 3 developers, I work on the architecture, code standards (strict TypeScript, ESLint, Jest tests, code reviews) and the security of the mobile client.",
     "Je porte une attention particulière à l'accessibilité (WCAG), à l'internationalisation (RTL) et à la performance, et j'aime travailler en équipe Agile avec les profils Back-End et Design.":
       "I pay particular attention to accessibility (WCAG), internationalisation (RTL) and performance, and I enjoy working in Agile teams with Back-End and Design profiles.",
     "Une question ou un projet ? <strong>Contactez-moi.</strong>":
@@ -36,7 +36,7 @@
     "d'expérience professionnelle": "of professional experience",
     "plateformes SaaS en production": "SaaS platforms in production",
     "de temps de traitement des réservations (Rakib)": "booking processing time (Rakib)",
-    "d'une équipe de 3 personnes": "of a team of 3",
+    "développeurs dans l'équipe Stayzi": "developers on the Stayzi team",
     "M'écrire": "Email me",
     "Ce que je fais": "What I do",
     "Interfaces modernes, responsive et performantes : TypeScript, Redux Toolkit, Tailwind CSS, intégration de maquettes Figma, consommation d'API REST.":
@@ -64,7 +64,7 @@
     "05/2025 – Présent": "05/2025 – Present",
     "Développement d'applications web et mobiles SaaS pour clients externes, de la conception à la mise en production.":
       "Development of SaaS web and mobile applications for external clients, from design to production.",
-    "(Tech Lead, équipe de 3)": "(Tech Lead, team of 3)",
+    "(équipe de 3)": "(team of 3)",
     "Back-office web en <strong>Next.js 16</strong> (App Router, TypeScript) et application mobile <strong>React Native / Expo</strong> pour les agents sur le terrain.":
       "Web back-office in <strong>Next.js 16</strong> (App Router, TypeScript) and a <strong>React Native / Expo</strong> mobile app for field agents.",
     "Architecture feature-first de l'app mobile, une seule base de code avec rendu natif iOS et Android (@expo/ui).":
@@ -119,7 +119,7 @@
 
     // projects
     "Tous": "All",
-    "SaaS B2B · Web &amp; Mobile · Tech Lead": "B2B SaaS · Web &amp; Mobile · Tech Lead",
+    "SaaS B2B · Web &amp; Mobile": "B2B SaaS · Web &amp; Mobile",
     "Application mobile · SaaS": "Mobile app · SaaS",
     "Application mobile": "Mobile app",
     "Application web · React": "Web app · React",
@@ -162,7 +162,7 @@
   };
 
   const PROJECT_DESC_EN = {
-    "Stayzi": "Short-term rental management SaaS for concierge companies in Morocco. Multi-tenant B2B platform: a web back-office (Next.js) and a field mobile app (React Native / Expo) for agents. As Tech Lead of a team of 3, I defined the microservices architecture (8 services, DDD/CQRS, Kafka), authentication and RBAC with Keycloak, the mobile security review, and the 3-language RTL-ready interface. Client project: the source code is private.",
+    "Stayzi": "Short-term rental management SaaS for concierge companies in Morocco. Multi-tenant B2B platform: a web back-office (Next.js) and a field mobile app (React Native / Expo) for agents. As part of a team of 3, I worked on the microservices architecture (8 services, DDD/CQRS, Kafka), authentication and RBAC with Keycloak, the mobile security review, and the 3-language RTL-ready interface. Client project: the source code is private.",
     "Rakib": "Mobile app and management platform for car rental agencies: real-time bookings, availability calendar, vehicle and contract tracking with e-signature, client history. Result: -70 % booking processing time and 95 % user satisfaction.",
     "AjiSalit": "Mobile app that digitises receipts and tracks orders for craftspeople: no more paper, everything is stored and managed digitally.",
     "WarehouseOps": "Warehouse inventory management app: product management, stock tracking, barcode scanning, authentication and a statistics dashboard.",
@@ -182,7 +182,7 @@
 
   const META_EN = {
     title: "Mohamed El Morjani | Full-Stack Web & Mobile Developer, Rabat",
-    description: "Mohamed El Morjani, Full-Stack Web & Mobile Developer in Rabat, at Jump iT. Tech Lead on Stayzi: React, Next.js, TypeScript, React Native and NestJS.",
+    description: "Mohamed El Morjani, Full-Stack Web & Mobile Developer in Rabat, at Jump iT. I work on Stayzi: React, Next.js, TypeScript, React Native and NestJS.",
   };
 
   const tmp = document.createElement("div");
