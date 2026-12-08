@@ -8,15 +8,13 @@
 (function () {
   const EN = {
     // sidebar
-    "Développeur Front-End &amp; Mobile": "Front-End &amp; Mobile Developer",
-    '<span class="status-dot"></span>Disponible immédiatement': '<span class="status-dot"></span>Available immediately',
+    "Développeur Full-Stack Web &amp; Mobile": "Full-Stack Web &amp; Mobile Developer",
+    "Me contacter": "Contact me",
     "Afficher les contacts": "Show contacts",
     "E-mail": "Email",
     "Téléphone": "Phone",
     "Localisation": "Location",
-    "Rabat, Maroc · mobile sur Casablanca": "Rabat, Morocco · open to Casablanca",
-    "Disponibilité": "Availability",
-    "Immédiate · CDI": "Immediate · Full-time",
+    "Rabat, Maroc": "Rabat, Morocco",
     "Télécharger mon CV": "Download my CV",
 
     // nav + titles
@@ -25,16 +23,16 @@
     "Projets": "Projects",
 
     // about
-    'Bonjour, je suis <strong>Mohamed El Morjani</strong>, développeur Front-End &amp; Mobile spécialisé en <strong>React, Next.js, TypeScript et React Native</strong>.':
-      'Hi, I\'m <strong>Mohamed El Morjani</strong>, a Front-End &amp; Mobile developer specialised in <strong>React, Next.js, TypeScript and React Native</strong>.',
-    "Avec près de 2 ans d'expérience chez Jump IT, j'ai conçu et livré des plateformes SaaS B2B de bout en bout : interfaces web (Next.js, Redux Toolkit, Tailwind CSS), applications mobiles (React Native / Expo) et APIs (NestJS, Laravel).":
-      "With almost 2 years of experience at Jump IT, I have designed and delivered B2B SaaS platforms end to end: web interfaces (Next.js, Redux Toolkit, Tailwind CSS), mobile apps (React Native / Expo) and APIs (NestJS, Laravel).",
-    "Tech Lead sur Stayzi, j'ai défini l'architecture, instauré les standards de code (TypeScript strict, ESLint, tests Jest, revues de code) et conduit la revue de sécurité du client mobile.":
-      "As Tech Lead on Stayzi, I defined the architecture, set the code standards (strict TypeScript, ESLint, Jest tests, code reviews) and led the security review of the mobile client.",
+    'Bonjour, je suis <strong>Mohamed El Morjani</strong>, développeur Full-Stack Web &amp; Mobile spécialisé en <strong>React, Next.js, TypeScript, React Native et NestJS</strong>.':
+      'Hi, I\'m <strong>Mohamed El Morjani</strong>, a Full-Stack Web &amp; Mobile developer specialised in <strong>React, Next.js, TypeScript, React Native and NestJS</strong>.',
+    "Développeur Full-Stack chez Jump iT, avec près de 2 ans d'expérience, j'ai conçu et livré des plateformes SaaS B2B de bout en bout : interfaces web (Next.js, Redux Toolkit, Tailwind CSS), applications mobiles (React Native / Expo) et APIs (NestJS, Laravel).":
+      "As a Full-Stack Developer at Jump iT with almost 2 years of experience, I have designed and delivered B2B SaaS platforms end to end: web interfaces (Next.js, Redux Toolkit, Tailwind CSS), mobile apps (React Native / Expo) and APIs (NestJS, Laravel).",
+    "Mon projet actuel est Stayzi, un SaaS de gestion de locations courte durée pour les conciergeries au Maroc. En tant que Tech Lead, j'ai défini l'architecture, instauré les standards de code (TypeScript strict, ESLint, tests Jest, revues de code) et conduit la revue de sécurité du client mobile.":
+      "My current project is Stayzi, a short-term rental management SaaS for concierge companies in Morocco. As Tech Lead, I defined the architecture, set the code standards (strict TypeScript, ESLint, Jest tests, code reviews) and led the security review of the mobile client.",
     "Je porte une attention particulière à l'accessibilité (WCAG), à l'internationalisation (RTL) et à la performance, et j'aime travailler en équipe Agile avec les profils Back-End et Design.":
       "I pay particular attention to accessibility (WCAG), internationalisation (RTL) and performance, and I enjoy working in Agile teams with Back-End and Design profiles.",
-    "<strong>Disponible immédiatement</strong> et mobile sur Casablanca : parlons de votre projet.":
-      "<strong>Available immediately</strong> and open to working in Casablanca: let's talk about your project.",
+    "Une question ou un projet ? <strong>Contactez-moi.</strong>":
+      "A question or a project? <strong>Get in touch.</strong>",
     "≈ 2 ans": "≈ 2 years",
     "d'expérience professionnelle": "of professional experience",
     "plateformes SaaS en production": "SaaS platforms in production",
@@ -65,7 +63,7 @@
 
     // resume
     "Expérience professionnelle": "Professional experience",
-    "Développeur Web &amp; Mobile (React / Next.js / React Native)": "Web &amp; Mobile Developer (React / Next.js / React Native)",
+    "Développeur Full-Stack": "Full-Stack Developer",
     "05/2025 – Présent": "05/2025 – Present",
     "Développement d'applications web et mobiles SaaS pour clients externes, de la conception à la mise en production.":
       "Development of SaaS web and mobile applications for external clients, from design to production.",
@@ -93,7 +91,7 @@
       "<strong>React Native / Expo</strong> mobile app (Redux Toolkit) that digitises receipts and tracks craftspeople's orders.",
     "Pilotage du front-end et du back-office en partenariat étroit avec le développeur Back-End.":
       "Led the front-end and back-office in close partnership with the Back-End developer.",
-    "Stage Développeur Full Stack": "Full Stack Developer Internship",
+    "Stage Développeur Full-Stack": "Full-Stack Developer Internship",
     "Maintenance et nouvelles fonctionnalités sur 2 projets clients (e-commerce, école) en équipe Agile (Scrum).":
       "Maintenance and new features on 2 client projects (e-commerce, school) in an Agile (Scrum) team.",
     "Intégration de maquettes Figma en code responsive et plus de 10 fonctionnalités backend Laravel.":
@@ -118,8 +116,8 @@
     "Méthodes &amp; gestion de projet": "Methods &amp; project management",
     "Accessibilité WCAG": "WCAG accessibility",
     "Langues": "Languages",
-    "Arabe · langue maternelle": "Arabic · native",
-    "Français · courant": "French · fluent",
+    "Arabe · natif": "Arabic · native",
+    "Français · intermédiaire": "French · intermediate",
     "Anglais · intermédiaire": "English · intermediate",
 
     // projects
@@ -128,20 +126,20 @@
     "Application mobile · SaaS": "Mobile app · SaaS",
     "Application mobile": "Mobile app",
     "Application web · React": "Web app · React",
-    "Application web · Full Stack": "Web app · Full Stack",
+    "Application web · Full-Stack": "Web app · Full-Stack",
     "Catégorie": "Category",
     "Technologies utilisées :": "Technologies used:",
     '<ion-icon name="globe-outline"></ion-icon> Voir le projet': '<ion-icon name="globe-outline"></ion-icon> View project',
     '<ion-icon name="logo-github"></ion-icon> Code source': '<ion-icon name="logo-github"></ion-icon> Source code',
     '<ion-icon name="logo-figma"></ion-icon> Maquette Figma': '<ion-icon name="logo-figma"></ion-icon> Figma design',
 
-    "Stayzi · Plateforme SaaS B2B de gestion de conciergerie": "Stayzi · B2B SaaS concierge management platform",
+    "Stayzi · SaaS de gestion de locations courte durée pour les conciergeries au Maroc": "Stayzi · Short-term rental management SaaS for concierge companies in Morocco",
     "Rakib · Plateforme SaaS de location de voitures": "Rakib · Car rental SaaS platform",
     "AjiSalit · Application de numérisation des reçus": "AjiSalit · Receipt digitisation app",
 
     // contact
-    'Un poste, une mission ou une question ? Je réponds rapidement. <strong>Disponible immédiatement, mobile sur Casablanca.</strong>':
-      'A job, a project or a question? I reply quickly. <strong>Available immediately, open to Casablanca.</strong>',
+    "Une question ou un projet ? Je réponds rapidement.":
+      "A question or a project? I reply quickly.",
     "<b>Téléphone</b>+212 642 090 763": "<b>Phone</b>+212 642 090 763",
     "Formulaire de contact": "Contact form",
     "Envoyer le message": "Send message",
@@ -154,7 +152,7 @@
   };
 
   const PROJECT_DESC_EN = {
-    "Stayzi": "Multi-tenant B2B SaaS platform for concierge services: a web back-office (Next.js) and a field mobile app (React Native / Expo) for agents. As Tech Lead of a team of 3, I defined the microservices architecture (8 services, DDD/CQRS, Kafka), authentication and RBAC with Keycloak, the mobile security review, and the 3-language RTL-ready interface. Client project: the source code is private.",
+    "Stayzi": "Short-term rental management SaaS for concierge companies in Morocco. Multi-tenant B2B platform: a web back-office (Next.js) and a field mobile app (React Native / Expo) for agents. As Tech Lead of a team of 3, I defined the microservices architecture (8 services, DDD/CQRS, Kafka), authentication and RBAC with Keycloak, the mobile security review, and the 3-language RTL-ready interface. Client project: the source code is private.",
     "Rakib": "Mobile app and management platform for car rental agencies: real-time bookings, availability calendar, vehicle and contract tracking with e-signature, client history. Result: -70 % booking processing time and 95 % user satisfaction.",
     "AjiSalit": "Mobile app that digitises receipts and tracks orders for craftspeople: no more paper, everything is stored and managed digitally.",
     "WarehouseOps": "Warehouse inventory management app: product management, stock tracking, barcode scanning, authentication and a statistics dashboard.",
@@ -173,8 +171,8 @@
   };
 
   const META_EN = {
-    title: "Mohamed El Morjani | Front-End React & React Native Mobile Developer",
-    description: "Portfolio of Mohamed El Morjani, Front-End React / Next.js and React Native mobile developer (TypeScript). Almost 2 years of experience, Tech Lead on a B2B SaaS platform. Available immediately, open to Casablanca.",
+    title: "Mohamed El Morjani | Full-Stack Web & Mobile Developer, Rabat",
+    description: "Mohamed El Morjani, Full-Stack Web & Mobile Developer in Rabat, at Jump iT. Tech Lead on Stayzi: React, Next.js, TypeScript, React Native and NestJS.",
   };
 
   const tmp = document.createElement("div");
@@ -221,9 +219,9 @@
 
     const t = lang === "en" ? META_EN : frMeta;
     document.title = t.title;
-    [['meta[name="description"]'], ['meta[property="og:description"]']].forEach(([s]) => { const m = meta(s); if (m) m.content = t.description; });
-    const ogTitle = meta('meta[property="og:title"]');
-    if (ogTitle) ogTitle.content = lang === "en" ? "Mohamed El Morjani | Front-End React & Mobile Developer" : "Mohamed El Morjani | Développeur Front-End React & Mobile";
+    const setMeta = (sel, value) => { const m = meta(sel); if (m) m.content = value; };
+    ['meta[name="description"]', 'meta[property="og:description"]', 'meta[name="twitter:description"]'].forEach((s) => setMeta(s, t.description));
+    ['meta[property="og:title"]', 'meta[name="twitter:title"]'].forEach((s) => setMeta(s, t.title));
 
     document.querySelectorAll("[data-lang-toggle]").forEach((b) => {
       b.textContent = lang === "en" ? "FR" : "EN";

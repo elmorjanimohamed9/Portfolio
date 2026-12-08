@@ -400,32 +400,23 @@ function updateTheme(color) {
       primary: '#2A9AF6',
       secondary: '#01F9A6',
       gradient: 'linear-gradient(to right, #2A9AF6, #01F9A6)',
-      bgGradient: 'linear-gradient(135deg, #003764, hsla(152, 100%, 30%, 0) 59.86%), hsl(150, 3%, 13%)',
-      avatar: './assets/images/my-avatar-blue.webp'
+      bgGradient: 'linear-gradient(135deg, #003764, hsla(152, 100%, 30%, 0) 59.86%), hsl(150, 3%, 13%)'
     },
     purple: {
       primary: '#b623fe',
       secondary: '#26cefd',
       gradient: 'linear-gradient(to right, #b623fe, #26cefd)',
-      bgGradient: 'linear-gradient(135deg, #300048, hsla(152, 100%, 30%, 0) 59.86%), hsl(150, 3%, 13%)',
-      avatar: './assets/images/my-avatar-purple.webp'
+      bgGradient: 'linear-gradient(135deg, #300048, hsla(152, 100%, 30%, 0) 59.86%), hsl(150, 3%, 13%)'
     },
     orange: {
       primary: '#f93a00',
       secondary: '#f8cc21',
       gradient: 'linear-gradient(to right, #f93a00, #f8cc21)',
-      bgGradient: 'linear-gradient(135deg, #551400, hsla(152, 100%, 30%, 0) 59.86%), hsl(150, 3%, 13%)',
-      avatar: './assets/images/my-avatar-orange.webp'
+      bgGradient: 'linear-gradient(135deg, #551400, hsla(152, 100%, 30%, 0) 59.86%), hsl(150, 3%, 13%)'
     }
   };
 
   const selectedTheme = themes[color];
-
-  // Update avatar image
-  const avatar = document.querySelector('.avatar-box img');
-  if (avatar) {
-    avatar.src = selectedTheme.avatar;
-  }
 
   // Update CSS variables
   root.style.setProperty('--orange-yellow-crayola', selectedTheme.primary);
