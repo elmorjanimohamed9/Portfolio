@@ -2708,6 +2708,9 @@ textarea.form-input::-webkit-resizer {
 
 @media (min-width: 580px) {
   .stats-list { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (min-width: 768px) {
   .contact-cards-list { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -2779,6 +2782,32 @@ textarea.form-input::-webkit-resizer {
   overflow: visible;
   text-overflow: clip;
   overflow-wrap: anywhere;
+}
+
+/* keep the e-mail address on one line */
+.contact-info a[href^="mailto:"],
+.contact-card[href^="mailto:"] span { white-space: nowrap; }
+
+@media (max-width: 374px) {
+  .contact-card { gap: 10px; padding: 14px 12px; }
+  .contact-card i { width: 20px; }
+}
+
+@media (max-width: 359px) {
+  .contact-info a[href^="mailto:"],
+  .contact-card[href^="mailto:"] span { font-size: 12px; }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .contact-info a[href^="mailto:"] { font-size: 14px; }
+}
+
+/* narrow desktop sidebar: the address takes the full width, under the icon */
+@media (min-width: 1250px) {
+  .contact-item--email { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; }
+  .contact-item--email .contact-info { display: contents; }
+  .contact-item--email .contact-title { align-self: center; margin: 0; }
+  .contact-item--email .contact-link { grid-column: 1 / -1; font-size: 12px; }
 }
 
 .timeline-bullets { list-style: disc; padding-left: 20px; }
