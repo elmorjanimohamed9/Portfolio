@@ -126,9 +126,9 @@
     "Application web · Full-Stack": "Web app · Full-Stack",
     "Catégorie": "Category",
     "Technologies utilisées :": "Technologies used:",
-    '<ion-icon name="globe-outline"></ion-icon> Voir le projet': '<ion-icon name="globe-outline"></ion-icon> View project',
-    '<ion-icon name="logo-github"></ion-icon> Code source': '<ion-icon name="logo-github"></ion-icon> Source code',
-    '<ion-icon name="logo-figma"></ion-icon> Maquette Figma': '<ion-icon name="logo-figma"></ion-icon> Figma design',
+    "Voir le projet": "View project",
+    "Code source": "Source code",
+    "Maquette Figma": "Figma design",
 
     "Stayzi · SaaS de gestion de locations courte durée pour les conciergeries au Maroc": "Stayzi · Short-term rental management SaaS for concierge companies in Morocco",
     "Rakib · Plateforme SaaS de location de voitures": "Rakib · Car rental SaaS platform",
@@ -146,6 +146,19 @@
     "Nom complet": "Full name",
     "Adresse e-mail": "Email address",
     "Votre message": "Your message",
+  };
+
+  const ALTS_EN = {
+    "Logo Stayzi": "Stayzi logo",
+    "Logo Rakib": "Rakib logo",
+    "Logo AjiSalit": "AjiSalit logo",
+    "Stayzi - SaaS de gestion de locations courte durée": "Stayzi - short-term rental management SaaS",
+    "Rakib - application de gestion de location de voitures": "Rakib - car rental management app",
+    "AjiSalit - numérisation des reçus et suivi des commandes": "AjiSalit - receipt digitisation and order tracking",
+    "WarehouseOps - gestion d'inventaire": "WarehouseOps - inventory management",
+    "PeoplePerTask - plateforme de freelance": "PeoplePerTask - freelance platform",
+    "StadiumStream - gestion des tickets CAN 2023": "StadiumStream - CAN 2023 ticket management",
+    "Sahifat - gestion de bibliothèque en ligne": "Sahifat - online library management",
   };
 
   const PROJECT_DESC_EN = {
@@ -177,16 +190,15 @@
   const norm = (html) => { tmp.innerHTML = html; return collapse(tmp.innerHTML); };
 
   const dict = new Map(Object.entries(EN).map(([k, v]) => [norm(k), v]));
-  const originals = new Map(); // element -> French innerHTML
   const SKIP = new Set(["SCRIPT", "STYLE", "SVG", "ION-ICON", "NOSCRIPT", "HEAD", "IFRAME"]);
 
-  let translated = []; // elements that have an English version
+  let translated = []; // { el, fr, en } captured before anything rewrites the DOM
   function scan() {
     translated = [];
     const walk = (el) => {
       if (SKIP.has(el.tagName.toUpperCase())) return;
       const key = collapse(el.innerHTML);
-      if (key && dict.has(key)) { translated.push(el); return; }
+      if (key && dict.has(key)) { translated.push({ el, fr: el.innerHTML, en: dict.get(key) }); return; }
       for (const child of el.children) walk(child);
     };
     walk(document.body);
@@ -203,11 +215,13 @@
     lang = next === "en" ? "en" : "fr";
     document.documentElement.lang = lang;
 
-    for (const el of translated) {
-      if (!originals.has(el)) originals.set(el, el.innerHTML);
-      const fr = originals.get(el);
-      el.innerHTML = lang === "en" ? dict.get(collapse(fr)) : fr;
-    }
+    for (const { el, fr, en } of translated) el.innerHTML = lang === "en" ? en : fr;
+
+    document.querySelectorAll("img[alt]").forEach((img) => {
+      if (!img.dataset.altFr) img.dataset.altFr = img.alt;
+      const en = ALTS_EN[img.dataset.altFr];
+      if (en) img.alt = lang === "en" ? en : img.dataset.altFr;
+    });
 
     document.querySelectorAll("[placeholder]").forEach((el) => {
       if (!el.dataset.phFr) el.dataset.phFr = el.placeholder;

@@ -141,10 +141,11 @@ projectItems.forEach(item => {
     if (gallery) {
       gallery.replaceChildren();
       const shots = (this.dataset.gallery || "").split(",").map((s) => s.trim()).filter(Boolean);
+      const shotLabel = window.i18n?.lang === "en" ? "screenshot" : "capture";
       shots.forEach((src, i) => {
         const shot = document.createElement("img");
         shot.src = src;
-        shot.alt = `${title} - capture ${i + 1}`;
+        shot.alt = `${title} - ${shotLabel} ${i + 1}`;
         shot.loading = "lazy";
         gallery.appendChild(shot);
       });
