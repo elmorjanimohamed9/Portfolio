@@ -107,6 +107,7 @@
       "Chouaib Doukkali Faculty of Sciences, El Jadida. Networks and Telecommunications track.",
     "Baccalauréat en Sciences Physiques": "High School Diploma in Physical Sciences",
     "Lycée Ras El Ain.": "Ras El Ain High School.",
+    "Vérifier": "Verify",
     "Compétences": "Skills",
     "Bases de données": "Databases",
     "Qualité &amp; outils": "Quality &amp; tools",
